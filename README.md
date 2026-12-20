@@ -1,0 +1,1 @@
+An educational 3D drone rescue simulation developed as part of a Robotics presentation. The project demonstrates human-drone interaction through real-time hand gesture recognition using MediaPipe and Three.js, combining robotics concepts, computer vision, and interactive 3D visualization.
